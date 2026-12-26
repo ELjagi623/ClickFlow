@@ -10,7 +10,7 @@
 [![MIT license](https://img.shields.io/badge/license-MIT-f4c430?style=flat-square)](LICENSE)
 ![Platform](https://img.shields.io/badge/Windows_10%2F11-tested-0078d4?style=flat-square)
 
-[Download](#download) · [Quick start](#quick-start) · [Features](#features) · [Reference](docs/reference.md) · [中文](README.zh-CN.md)
+[Website](https://clickflow.eljagi.com/en) · [Download](#download) · [Quick start](#quick-start) · [Features](#features) · [Reference](docs/reference.md) · [中文](README.zh-CN.md)
 
 <img src="docs/images/screenshot-simple.png" width="760" alt="ClickFlow main window in Simple mode: the step list, the target image and the speed controls">
 

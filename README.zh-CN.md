@@ -10,7 +10,7 @@
 [![MIT 许可证](https://img.shields.io/badge/license-MIT-f4c430?style=flat-square)](LICENSE)
 ![平台](https://img.shields.io/badge/Windows_10%2F11-已测试-0078d4?style=flat-square)
 
-[下载](#下载) · [快速开始](#快速开始) · [功能](#功能) · [详细参考](docs/reference.md) · [English](README.md)
+[官网](https://clickflow.eljagi.com) · [下载](#下载) · [快速开始](#快速开始) · [功能](#功能) · [详细参考](docs/reference.md) · [English](README.md)
 
 <img src="docs/images/screenshot-zh.png" width="760" alt="ClickFlow 主界面(简易模式):步骤列表、目标图像和速度设置">
 
